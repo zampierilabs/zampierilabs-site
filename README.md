@@ -1,6 +1,7 @@
-# paudexlabs-site
+# zampierilabs-site
 
-Source of the Paudex Labs website, [paudexlabs.com](https://paudexlabs.com).
+Source of the Zampieri Labs website, [zampierilabs.com](https://zampierilabs.com).
+The former domain paudexlabs.com redirects here (Cloudflare redirect rule).
 
 The site is plain static HTML and CSS (`index.html`, `style.css`): no JavaScript, no build step,
 no external requests. It is served by GitHub Pages straight from the root of the `main` branch,
